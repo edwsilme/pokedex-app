@@ -45,7 +45,7 @@ La aplicación permite visualizar Pokémon por generaciones, mostrando informaci
 
 1. **Clonar el repositorio:**
 	```bash
-	git clone https://github.com/edwsilme/spaceInvaders.git
+	git clone https://github.com/edwsilme/pokedex-app.git
 	```
 
 ## 🚀 Cómo ejecutar el proyecto

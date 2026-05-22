@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# app-pokedex
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplicación web tipo Pokédex desarrollada con React y Tailwind CSS, consumiendo datos desde la API pública de Pokémon: PokéAPI.
 
-## Available Scripts
+La aplicación permite visualizar Pokémon por generaciones, mostrando información como imagen, nombre y tipos, con una interfaz inspirada en el universo Pokémon.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Características
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Visualización de Pokémon por generaciones
+- Tarjetas dinámicas con colores según el tipo Pokémon
+- Íconos personalizados por tipo
+- Diseño responsive
+- Consumo de API REST
+- Interfaz moderna usando Tailwind CSS
+- Carga dinámica de datos
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Tecnologías utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React
+- JavaScript
+- Tailwind CSS
+- PokéAPI
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Estructura del proyecto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```text
+/pokedex-app/
+   |- public/
+   |- src/
+		|- components/
+		|- services/
+		|- utils/
+	|- README.md
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📦 Instalación
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Clonar el repositorio:**
+	```bash
+	git clone https://github.com/edwsilme/spaceInvaders.git
+	```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Cómo ejecutar el proyecto
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Entra a la carpeta del proyecto:**
+	```bash
+	cd app-pokedex
+	```
+2. **Instala las dependencias:**
+	```bash
+	npm install
+	```
+3. **Ejecuta el juego:**
+	```bash
+	npm start
+	```
+	
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Screenshot
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+<img src="https://github.com/edwsilme/raw/blob/main/img-pokedex/001.png" width="500">
+<img src="https://github.com/edwsilme/raw/blob/main/img-pokedex/002.png" width="500">
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+	
